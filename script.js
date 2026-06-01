@@ -1,4 +1,4 @@
-const API_KEY = "d2864f9d1adb4cb2882fb00e66914bca";
+const API_KEY = "YOUR_API_KEY";
 const url = "https://newsapi.org/v2/everything?q=";
 
 let currentQuery = "India";
